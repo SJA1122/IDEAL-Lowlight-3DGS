@@ -16,7 +16,7 @@ The core 3DGS implementation is highly optimized and built upon the [gsplat](htt
 
 To facilitate easy reproduction, we provide the fully pre-processed datasets. This includes the original extremely dark images, the enhanced images, and the corresponding depth maps. We recommend downloading the prepared dataset directly to avoid configuring multiple complex pre-processing environments.
 
-* **Download Dataset:** [https://drive.google.com/file/d/12ckxwOazXq2tjzlrebdlzZdng74jEtiX/view?usp=sharing]
+* Download Dataset: [Pre-processed Dataset](https://drive.google.com/file/d/12ckxwOazXq2tjzlrebdlzZdng74jEtiX/view?usp=sharing)
 * Please extract the downloaded archive into the `data/` directory.
 
 ### Custom Data Preprocessing (Optional)
@@ -27,7 +27,7 @@ If you wish to process your own raw low-light datasets from scratch, please refe
 
 1. **Low-Light Enhancement:** We use a custom fine-tuned Zero-DCE++ model to enhance the raw dark images. 
    * The code and pre-trained weights are located in `data_preprocessing/light/`.
-   * You can find our fine-tuned weights (`finetuned_weight.pth`), the model definition (`model.py`), and the execution script (`run_data.py`) in this directory.
+   * You can find our [fine-tuned weights](https://drive.google.com/file/d/1pbww8n_lCZ37n3aikzPAaYsLiDLKNjU4/view?usp=sharing), the model definition (`model.py`), and the execution script (`run_data.py`) in this directory.
 2. **Depth Estimation:** We extract depth priors from the *enhanced* images using the Depth Anything V3 model.
    * Specifically, we use the `Depth Anything 3: DA3NESTED-GIANT-LARGE` variant. Please refer to their official repository for specific environment and inference details.
 
@@ -78,3 +78,11 @@ python eval.py -w outputs/.../latest.pt
 ```
 
 Config is automatically loaded from the checkpoint directory. Rendered images are saved to `{checkpoint_dir}/test/`.
+
+
+
+
+
+
+
+
